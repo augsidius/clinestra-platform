@@ -26,7 +26,7 @@ dependencies = [
 agents = ["clinestra-agents @ git+https://github.com/augsidius/clinestra-agents"]
 postgres = ["clinestra[postgres]"]
 mysql = ["clinestra[mysql]"]
-test = ["pytest>=7"]
+test = ["pytest>=7", "cryptography>=42"]
 
 [project.scripts]
 clinestra-platform = "clinestra_platform.cli:main"
