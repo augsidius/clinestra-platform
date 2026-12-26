@@ -1,0 +1,41 @@
+{
+  "def_kind": "protocol",
+  "key": "evidence_depression",
+  "version": 1,
+  "name": "Depression: starter evidence",
+  "review_status": "draft",
+  "description": "Antidepressants and collaborative care. A short reading list, not a guideline or a full review. Have a clinician review it before use. Assigning it creates no care.",
+  "config": {
+    "pico": {
+      "population": "Adults with depression",
+      "intervention": "Antidepressants or collaborative care",
+      "comparison": "Placebo, another antidepressant or usual care",
+      "outcome": "Response, dropout and depression symptoms"
+    },
+    "evidence": [
+      {
+        "id": "pmid_29477251",
+        "title": "Comparative efficacy and acceptability of 21 antidepressant drugs for the acute treatment of adults with major depressive disorder",
+        "journal": "Lancet",
+        "year": 2018,
+        "source_type": "meta_analysis",
+        "pmid": "29477251",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29477251/",
+        "finding": "Across 522 trials and 116,477 people, every antidepressant studied worked better than placebo, with odds ratios for response from 1.37 to 2.13.",
+        "note": "Differences between medicines were smaller and less certain. Covers acute treatment only."
+      },
+      {
+        "id": "pmid_23076925",
+        "title": "Collaborative care for depression and anxiety problems",
+        "journal": "Cochrane Database Syst Rev",
+        "year": 2012,
+        "source_type": "meta_analysis",
+        "pmid": "23076925",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23076925/",
+        "finding": "Across 79 trials and 24,308 people, collaborative care improved depression more than usual care in the short, medium and long term (relative risk of improvement about 1.3).",
+        "note": "No clear benefit remained in the very long term. Trials varied in risk of bias."
+      }
+    ],
+    "templates": []
+  }
+}

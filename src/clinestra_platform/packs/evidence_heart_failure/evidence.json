@@ -1,0 +1,63 @@
+{
+  "def_kind": "protocol",
+  "key": "evidence_heart_failure",
+  "version": 1,
+  "name": "Heart failure: starter evidence",
+  "review_status": "draft",
+  "description": "Medicines that reduce deaths and admissions. A short reading list, not a guideline or a full review. Have a clinician review it before use. Assigning it creates no care.",
+  "config": {
+    "pico": {
+      "population": "Adults with heart failure",
+      "intervention": "Spironolactone, sacubitril-valsartan or an SGLT2 inhibitor added to standard care",
+      "comparison": "Placebo, or enalapril",
+      "outcome": "Death, cardiovascular death and admission for heart failure"
+    },
+    "evidence": [
+      {
+        "id": "pmid_10471456",
+        "title": "The effect of spironolactone on morbidity and mortality in patients with severe heart failure (RALES)",
+        "journal": "N Engl J Med",
+        "year": 1999,
+        "source_type": "randomised_trial",
+        "pmid": "10471456",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10471456/",
+        "finding": "In severe heart failure, adding spironolactone lowered deaths over a mean of 24 months (35% against 46%; relative risk 0.70) and admissions for worsening heart failure by 35%.",
+        "note": "Breast enlargement or pain affected 10% of men on spironolactone. Stopped early for benefit."
+      },
+      {
+        "id": "pmid_25176015",
+        "title": "Angiotensin-neprilysin inhibition versus enalapril in heart failure (PARADIGM-HF)",
+        "journal": "N Engl J Med",
+        "year": 2014,
+        "source_type": "randomised_trial",
+        "pmid": "25176015",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25176015/",
+        "finding": "Sacubitril-valsartan (studied as LCZ696) lowered cardiovascular death or heart failure admission against enalapril (21.8% against 26.5%; hazard ratio 0.80) and death from any cause (17.0% against 19.8%).",
+        "note": "Low blood pressure was more common. Kidney problems, high potassium and cough were less common. Stopped early for benefit. Industry funded."
+      },
+      {
+        "id": "pmid_31535829",
+        "title": "Dapagliflozin in Patients with Heart Failure and Reduced Ejection Fraction (DAPA-HF)",
+        "journal": "N Engl J Med",
+        "year": 2019,
+        "source_type": "randomised_trial",
+        "pmid": "31535829",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31535829/",
+        "finding": "With reduced ejection fraction, dapagliflozin lowered worsening heart failure or cardiovascular death (16.3% against 21.2%; hazard ratio 0.74) with or without diabetes.",
+        "note": "Industry funded."
+      },
+      {
+        "id": "pmid_34449189",
+        "title": "Empagliflozin in Heart Failure with a Preserved Ejection Fraction (EMPEROR-Preserved)",
+        "journal": "N Engl J Med",
+        "year": 2021,
+        "source_type": "randomised_trial",
+        "pmid": "34449189",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34449189/",
+        "finding": "With preserved ejection fraction, empagliflozin lowered cardiovascular death or heart failure admission (13.8% against 17.1%; hazard ratio 0.79).",
+        "note": "The benefit came mainly from fewer admissions. Genital and urinary infections and low blood pressure were more common. Industry funded."
+      }
+    ],
+    "templates": []
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "def_kind": "protocol",
+  "key": "evidence_type_2_diabetes",
+  "version": 1,
+  "name": "Type 2 diabetes: starter evidence",
+  "review_status": "draft",
+  "description": "Prevention, glucose control and medicines with cardiovascular outcomes. A short reading list, not a guideline or a full review. Have a clinician review it before use. Assigning it creates no care.",
+  "config": {
+    "pico": {
+      "population": "Adults with type 2 diabetes or at high risk of it",
+      "intervention": "Lifestyle programmes, tighter glucose control or glucose-lowering medicines",
+      "comparison": "Placebo or conventional care",
+      "outcome": "New diabetes, complications, cardiovascular events and death"
+    },
+    "evidence": [
+      {
+        "id": "pmid_11832527",
+        "title": "Reduction in the incidence of type 2 diabetes with lifestyle intervention or metformin",
+        "journal": "N Engl J Med",
+        "year": 2002,
+        "source_type": "randomised_trial",
+        "pmid": "11832527",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11832527/",
+        "finding": "In people at high risk, a lifestyle programme cut new diabetes by 58% and metformin by 31% against placebo over 2.8 years on average. About 7 people needed the programme for three years to prevent one case, and about 14 needed metformin.",
+        "note": "It measured new diabetes, not later complications."
+      },
+      {
+        "id": "pmid_9742976",
+        "title": "Intensive blood-glucose control with sulphonylureas or insulin compared with conventional treatment (UKPDS 33)",
+        "journal": "Lancet",
+        "year": 1998,
+        "source_type": "randomised_trial",
+        "pmid": "9742976",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9742976/",
+        "finding": "Over 10 years, tighter control (HbA1c 7.0% against 7.9%) reduced any diabetes-related endpoint by 12% and small-vessel complications by 25%.",
+        "note": "Deaths were not clearly reduced. Hypoglycaemia was more common with tighter control."
+      },
+      {
+        "id": "pmid_9742977",
+        "title": "Effect of intensive blood-glucose control with metformin on complications in overweight patients with type 2 diabetes (UKPDS 34)",
+        "journal": "Lancet",
+        "year": 1998,
+        "source_type": "randomised_trial",
+        "pmid": "9742977",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9742977/",
+        "finding": "In overweight patients, metformin reduced any diabetes-related endpoint by 32% and death from any cause by 36% against conventional care.",
+        "note": "Adding metformin early to a sulphonylurea was linked to more diabetes-related deaths in a smaller part of the study."
+      },
+      {
+        "id": "pmid_26378978",
+        "title": "Empagliflozin, Cardiovascular Outcomes, and Mortality in Type 2 Diabetes (EMPA-REG OUTCOME)",
+        "journal": "N Engl J Med",
+        "year": 2015,
+        "source_type": "randomised_trial",
+        "pmid": "26378978",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26378978/",
+        "finding": "In 7,020 patients at high cardiovascular risk, empagliflozin lowered the main composite outcome (10.5% against 12.1%; hazard ratio 0.86), with relative reductions of 38% in cardiovascular death and 35% in heart failure admission.",
+        "note": "Heart attack and stroke rates did not differ significantly. Applies to people at high cardiovascular risk. Industry funded."
+      },
+      {
+        "id": "pmid_27295427",
+        "title": "Liraglutide and Cardiovascular Outcomes in Type 2 Diabetes (LEADER)",
+        "journal": "N Engl J Med",
+        "year": 2016,
+        "source_type": "randomised_trial",
+        "pmid": "27295427",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27295427/",
+        "finding": "In 9,340 patients followed for a median of 3.8 years, liraglutide lowered cardiovascular death, heart attack or stroke (13.0% against 14.9%; hazard ratio 0.87) and death from any cause (hazard ratio 0.85).",
+        "note": "Part industry funded."
+      }
+    ],
+    "templates": []
+  }
+}

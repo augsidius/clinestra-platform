@@ -1,0 +1,63 @@
+{
+  "def_kind": "protocol",
+  "key": "evidence_chronic_kidney_disease",
+  "version": 1,
+  "name": "Chronic kidney disease: starter evidence",
+  "review_status": "draft",
+  "description": "Medicines that slow loss of kidney function. A short reading list, not a guideline or a full review. Have a clinician review it before use. Assigning it creates no care.",
+  "config": {
+    "pico": {
+      "population": "Adults with chronic kidney disease, with or without type 2 diabetes",
+      "intervention": "SGLT2 inhibitors or losartan",
+      "comparison": "Placebo",
+      "outcome": "Kidney failure, loss of kidney function, cardiovascular events and death"
+    },
+    "evidence": [
+      {
+        "id": "pmid_11565518",
+        "title": "Effects of losartan on renal and cardiovascular outcomes in patients with type 2 diabetes and nephropathy (RENAAL)",
+        "journal": "N Engl J Med",
+        "year": 2001,
+        "source_type": "randomised_trial",
+        "pmid": "11565518",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11565518/",
+        "finding": "Losartan reduced the main composite outcome by 16% and end-stage kidney disease by 28% against placebo, more than its effect on blood pressure would explain.",
+        "note": "Deaths were not reduced."
+      },
+      {
+        "id": "pmid_30990260",
+        "title": "Canagliflozin and Renal Outcomes in Type 2 Diabetes and Nephropathy (CREDENCE)",
+        "journal": "N Engl J Med",
+        "year": 2019,
+        "source_type": "randomised_trial",
+        "pmid": "30990260",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30990260/",
+        "finding": "In 4,401 patients with type 2 diabetes and kidney disease, canagliflozin lowered the main composite outcome by 30% (43.2 against 61.2 events per 1,000 patient-years).",
+        "note": "Stopped early at a planned interim analysis. No significant difference in amputation or fracture. Industry funded."
+      },
+      {
+        "id": "pmid_32970396",
+        "title": "Dapagliflozin in Patients with Chronic Kidney Disease (DAPA-CKD)",
+        "journal": "N Engl J Med",
+        "year": 2020,
+        "source_type": "randomised_trial",
+        "pmid": "32970396",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32970396/",
+        "finding": "With or without diabetes, dapagliflozin lowered a composite of kidney function loss, kidney failure and renal or cardiovascular death (9.2% against 14.5%; hazard ratio 0.61). About 19 people needed treatment for a median of 2.4 years to prevent one event.",
+        "note": "Stopped early for benefit. Industry funded."
+      },
+      {
+        "id": "pmid_36331190",
+        "title": "Empagliflozin in Patients with Chronic Kidney Disease (EMPA-KIDNEY)",
+        "journal": "N Engl J Med",
+        "year": 2023,
+        "source_type": "randomised_trial",
+        "pmid": "36331190",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36331190/",
+        "finding": "In 6,609 patients at risk of progression, empagliflozin lowered progression of kidney disease or cardiovascular death (13.1% against 16.9%; hazard ratio 0.72), with similar results with and without diabetes.",
+        "note": "No significant difference in the combined outcome of heart failure admission or cardiovascular death. Industry funded."
+      }
+    ],
+    "templates": []
+  }
+}

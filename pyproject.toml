@@ -1,0 +1,47 @@
+[build-system]
+requires = ["hatchling>=1.18"]
+build-backend = "hatchling.build"
+
+[project]
+name = "clinestra-platform"
+dynamic = ["version"]
+description = "The Clinestra platform: API, sign-in, patient portal, consent forms and clinical notes."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "AGPL-3.0-or-later"
+license-files = ["LICENSE", "LICENSE-NOTICE.md"]
+authors = [{ name = "Augsidius" }]
+# Fork this repository; it is not published to PyPI.
+classifiers = ["Private :: Do Not Upload", "Development Status :: 3 - Alpha", "Intended Audience :: Healthcare Industry"]
+dependencies = [
+  "clinestra>=0.4,<0.5",
+  "fastapi>=0.110",
+  "uvicorn[standard]>=0.27",
+  "python-multipart>=0.0.9",
+  "httpx>=0.25",
+]
+
+[project.optional-dependencies]
+# AI agents. Everything else works without them.
+agents = ["clinestra-agents @ git+https://github.com/augsidius/clinestra-agents"]
+postgres = ["clinestra[postgres]"]
+mysql = ["clinestra[mysql]"]
+test = ["pytest>=7"]
+
+[project.scripts]
+clinestra-platform = "clinestra_platform.cli:main"
+
+[project.urls]
+Source = "https://github.com/augsidius/clinestra-platform"
+
+[tool.hatch.version]
+path = "src/clinestra_platform/_version.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/clinestra_platform"]
+
+[tool.hatch.metadata]
+allow-direct-references = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

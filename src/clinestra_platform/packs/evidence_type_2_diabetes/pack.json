@@ -1,0 +1,10 @@
+{
+  "pack_id": "evidence_type_2_diabetes",
+  "name": "Type 2 diabetes: starter evidence",
+  "version": "1.0.0",
+  "publisher": "Clinestra",
+  "licence": "AGPL-3.0-or-later. Starter content, not clinically reviewed.",
+  "definitions": [
+    "evidence.json"
+  ]
+}

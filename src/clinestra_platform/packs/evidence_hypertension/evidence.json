@@ -1,0 +1,74 @@
+{
+  "def_kind": "protocol",
+  "key": "evidence_hypertension",
+  "version": 1,
+  "name": "Hypertension: starter evidence",
+  "review_status": "draft",
+  "description": "Blood pressure targets, medicines, diet and home monitoring. A short reading list, not a guideline or a full review. Have a clinician review it before use. Assigning it creates no care.",
+  "config": {
+    "pico": {
+      "population": "Adults with raised blood pressure",
+      "intervention": "Lower targets, blood pressure medicines, dietary change or home monitoring",
+      "comparison": "Standard targets, placebo, a usual diet or clinic readings",
+      "outcome": "Cardiovascular events, death and blood pressure"
+    },
+    "evidence": [
+      {
+        "id": "pmid_26551272",
+        "title": "A Randomized Trial of Intensive versus Standard Blood-Pressure Control (SPRINT)",
+        "journal": "N Engl J Med",
+        "year": 2015,
+        "source_type": "randomised_trial",
+        "pmid": "26551272",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26551272/",
+        "finding": "In adults at raised cardiovascular risk without diabetes, aiming for a systolic pressure under 120 mm Hg instead of under 140 led to fewer major cardiovascular events (1.65% against 2.19% a year; hazard ratio 0.75) and fewer deaths (hazard ratio 0.73).",
+        "note": "Low blood pressure, fainting, electrolyte problems and acute kidney injury were more common with the lower target. People with diabetes were not studied."
+      },
+      {
+        "id": "pmid_26724178",
+        "title": "Blood pressure lowering for prevention of cardiovascular disease and death: a systematic review and meta-analysis",
+        "journal": "Lancet",
+        "year": 2016,
+        "source_type": "meta_analysis",
+        "pmid": "26724178",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26724178/",
+        "finding": "Across 123 studies and 613,815 people, each 10 mm Hg fall in systolic pressure went with about 20% fewer major cardiovascular events, 27% fewer strokes, 28% less heart failure and 13% fewer deaths.",
+        "note": "No clear effect on kidney failure was found."
+      },
+      {
+        "id": "pmid_33933205",
+        "title": "Pharmacological blood pressure lowering for primary and secondary prevention of cardiovascular disease across different levels of blood pressure",
+        "journal": "Lancet",
+        "year": 2021,
+        "source_type": "meta_analysis",
+        "pmid": "33933205",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33933205/",
+        "finding": "Individual records of 344,716 people from 48 trials showed benefit in proportion to the fall in pressure, with or without earlier cardiovascular disease, and at starting pressures not usually treated.",
+        "note": "Relative effects were similar between groups. The absolute benefit depends on each person's starting risk."
+      },
+      {
+        "id": "pmid_9099655",
+        "title": "A clinical trial of the effects of dietary patterns on blood pressure (DASH)",
+        "journal": "N Engl J Med",
+        "year": 1997,
+        "source_type": "randomised_trial",
+        "pmid": "9099655",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9099655/",
+        "finding": "A diet rich in fruit, vegetables and low-fat dairy, with less saturated fat, lowered pressure by 5.5/3.0 mm Hg more than the control diet, and by 11.4/5.5 mm Hg in people with hypertension.",
+        "note": "It measured blood pressure, not cardiovascular events."
+      },
+      {
+        "id": "pmid_29499873",
+        "title": "Efficacy of self-monitored blood pressure, with or without telemonitoring, for titration of antihypertensive medication (TASMINH4)",
+        "journal": "Lancet",
+        "year": 2018,
+        "source_type": "randomised_trial",
+        "pmid": "29499873",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29499873/",
+        "finding": "In 1,182 people, adjusting medicines from home readings gave a systolic pressure 3.5 mm Hg lower at 12 months than usual care, and 4.7 mm Hg lower with telemonitoring.",
+        "note": "The two home-monitoring groups did not differ from each other. Unmasked trial."
+      }
+    ],
+    "templates": []
+  }
+}
