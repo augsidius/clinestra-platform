@@ -338,6 +338,14 @@ Routes beyond the resource pattern, by group.
 | POST | `/v1/emr/clinical_notes/voice_to_clinical_notes_sse/` | Voice Sse |
 | POST | `/v1/emr/socket-ticket` | Short-lived ticket for the canvas socket (browsers cannot send headers on a WebSocket) |
 
+### OpenAI-compatible
+
+| Method | Path | Purpose |
+|---|---|---|
+| GET | `/v1/models` | The agents you can use, as models |
+| GET | `/v1/models/{model}` | One agent, as a model |
+| POST | `/v1/chat/completions` | Chat with an agent in the OpenAI format |
+
 ### Patient portal
 
 | Method | Path | Purpose |

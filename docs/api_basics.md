@@ -77,5 +77,8 @@ Rule errors include a request id for support:
 - [Care](api_care.md)
 - [Visits and capture](api_capture.md)
 - [Consent and governance](api_governance.md)
+- [Sign-in and accounts](accounts.md)
+- [Patient portal](portal.md)
+- [Clinical notes](clinical_notes.md)
 - [AI](https://github.com/augsidius/clinestra-agents/blob/main/docs/api.md)
 - [All routes](api.md)

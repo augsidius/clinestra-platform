@@ -120,6 +120,8 @@ clinestra-platform config
 
 ## Add people and services
 
+People can sign in with a username and password: see [Sign-in and accounts](accounts.md). Services and agents use API keys:
+
 ```bash
 clinestra-platform keys create --id dr_rao --site clinic_1 --role clinician
 clinestra-platform keys list
@@ -137,7 +139,7 @@ curl -X POST http://127.0.0.1:8000/v1/tools/call -H "Authorization: Bearer $KEY"
   -d '{"name": "fetch_evidence", "args": {"query": "SGLT2 inhibitor in kidney disease"}, "scope": "general"}'
 ```
 
-They are a starting point, not a guideline or a full review, and are marked `draft` until your clinicians review them. To leave one out, remove it from `CLINESTRA_PACKS`.
+They are a starting point, not a guideline or a full review, and are marked `draft` until your clinicians review them. See [Evidence packs](evidence.md).
 
 ## Add content
 
@@ -152,4 +154,5 @@ See [Packs](https://github.com/augsidius/clinestra/blob/main/docs/packs.md).
 ## Next
 
 - [Configuration](configuration.md): every setting
+- [Sign-in and accounts](accounts.md): set the first password
 - [Deployment](deployment.md): production

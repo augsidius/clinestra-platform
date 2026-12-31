@@ -86,9 +86,9 @@ definitions = tools.definitions(ctx, actor=agent)   # give these to your model
 result = tools.call(agent, "summarize_patient", {}, ctx)
 ```
 
-## Draw agent output in React
+## Draw agent output
 
-See [UI components](ui_components.md).
+Agents can answer with typed blocks, such as a trend chart or a medication list. See [UI blocks](https://github.com/augsidius/clinestra-agents/blob/main/docs/ui_components.md).
 
 ## Check nothing was altered
 

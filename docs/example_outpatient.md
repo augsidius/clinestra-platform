@@ -71,13 +71,13 @@ assert h.list(dr, "medication", patient.id)[0].code == "telmisartan"
 
 ## Build the screen
 
-| Part | API | UI component |
+| Part | API | Notes |
 |---|---|---|
-| Queue | `GET /v1/encounters?status=pending` | `JourneyBoard`, if the visit has a workflow |
-| Case sheet | `PATCH /v1/note-pages/{id}`, then `POST /v1/note-pages/{id}/transition` | `NotePageEditor` |
-| Suggestions | `GET /v1/proposals?status=pending` | `ProposalInbox` |
-| Prescription | `POST /v1/regimens`, then `POST /v1/regimens/{id}/transition` | `ConceptView` |
-| Assistant panel | `GET /v1/tools`, `POST /v1/tools/call` | `Blocks` |
+| Queue | `GET /v1/encounters?status=pending` | One column per stage, if the visit has a workflow |
+| Case sheet | `PATCH /v1/note-pages/{id}`, then `POST /v1/note-pages/{id}/transition` | Build the form from the page's definition |
+| Suggestions | `GET /v1/proposals?status=pending` | Show the rationale and origin, with accept and reject |
+| Prescription | `POST /v1/regimens`, then `POST /v1/regimens/{id}/transition` | Offer only the moves the API allows |
+| Assistant panel | `GET /v1/tools`, `POST /v1/tools/call` | See [AI API](https://github.com/augsidius/clinestra-agents/blob/main/docs/api.md) |
 
 To give each visit type a queue, add a `workflow` to its `encounter` definition. See [Longitudinal care](https://github.com/augsidius/clinestra/blob/main/docs/longitudinal_care.md#workflows).
 
@@ -85,7 +85,7 @@ To give each visit type a queue, add a `workflow` to its `encounter` definition.
 
 ```text
 Build an outpatient clinic web application in React and TypeScript on the Clinestra API.
-Read the Clinestra docs first: api_basics, flows, ui_components, ai_harness and example_outpatient.
+Read these Clinestra docs first: API conventions, Example flows, Agent tools, Example: outpatient clinic.
 
 Screens:
 1. Today: a queue of encounters at this site, with status and start time.
@@ -93,7 +93,6 @@ Screens:
 3. Inbox: pending proposals with origin and rationale, using accept and reject.
 4. Prescription: create a regimen, then show signing, counter-signing and activation.
 
-Use NotePageEditor, ProposalInbox and ConceptView from @clinestra/blocks.
 Read the API address and key from environment variables.
 
 Rules:
@@ -102,5 +101,5 @@ Rules:
 - Offer only the state moves the API allows.
 - Never let an agent finalize a page or change a clinical record directly.
 
-Include a seed script based on the Python in example_outpatient, and a README with run steps.
+Include a seed script based on the Python in the example, and a README with run steps.
 ```

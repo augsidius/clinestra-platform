@@ -53,6 +53,7 @@ The response is the new patient record.
 
 ## Next
 
+- [Sign-in and accounts](accounts.md): set the first admin password
 - [Setup](setup.md): every setup option, including Postgres and MySQL
 - [How-to guides](guides.md): one task at a time
 - [Example flows](flows.md): complete scenarios

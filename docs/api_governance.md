@@ -60,7 +60,7 @@ curl -s $API/definitions -H "$AUTH" -H 'Content-Type: application/json' \
 
 ## Consent forms
 
-Send a form for signature, then read the signed result.
+Send a form for signature, then read the signed result. See [Consent forms](consent_forms.md).
 
 | Route | Does |
 |---|---|

@@ -75,12 +75,12 @@ assert [(t.title, t.priority) for t in tasks] == [("Review low SpO2", "urgent")]
 
 ## Build the screen
 
-| Part | API | UI component |
+| Part | API | Notes |
 |---|---|---|
-| Bed grid | `GET /v1/encounters?status=pending`, filtered by `setting_id` | Your own layout |
-| Latest observations | `GET /v1/observations?patient_id=...` | `Blocks` with `observation_table` |
-| Escalations | `GET /v1/tasks?patient_id=...&status=open` | `TaskBoard` |
-| Medications | `GET /v1/medications?patient_id=...` | `ConceptView` |
+| Bed grid | `GET /v1/encounters?status=pending`, filtered by `setting_id` | One card per bed |
+| Latest observations | `GET /v1/observations?patient_id=...` | Keep the latest value of each code |
+| Escalations | `GET /v1/tasks?patient_id=...&status=open` | Urgent first |
+| Medications | `GET /v1/medications?patient_id=...` | Current medications only |
 
 Check your site's reaction with a test reading before using it on a ward. A reaction runs only when a record enters the named state.
 
@@ -88,7 +88,7 @@ Check your site's reaction with a test reading before using it on a ward. A reac
 
 ```text
 Build an inpatient ward board in React and TypeScript on the Clinestra API.
-Read the Clinestra docs first: api_basics, definitions in the open standard, ui_components and example_inpatient.
+Read these Clinestra docs first: API conventions, Definitions, Clinical engine, Example: inpatient ward board.
 
 Screens:
 1. Ward: a grid of beds from the open encounters at one clinical_setting. Color each bed by its open urgent tasks.
@@ -96,7 +96,7 @@ Screens:
 3. Escalations: urgent tasks for the ward, sorted by age.
 
 Keep the bed number in application configuration or the encounter's reason. Do not add new resource types.
-Use TaskBoard, ConceptView and Blocks from @clinestra/blocks. Poll every 30 seconds.
+Poll every 30 seconds.
 
 Rules:
 - The API is the source of truth. Do not calculate early warning scores in the client.
@@ -104,5 +104,5 @@ Rules:
 - Escalation thresholds belong in a reaction definition, reviewed by a clinical lead, not in client code.
 - When the API refuses a request, show its error message.
 
-Include a seed script based on the Python in example_inpatient, and a README with run steps.
+Include a seed script based on the Python in the example, and a README with run steps.
 ```

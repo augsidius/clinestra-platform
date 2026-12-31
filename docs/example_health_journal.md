@@ -49,13 +49,13 @@ assert consent.status == "granted"
 
 ## Build the screen
 
-| Part | API | UI component |
+| Part | API | Notes |
 |---|---|---|
-| Sign-in | `/v1/portal` routes | Your own form |
-| Log a reading | `POST /v1/journal-entries` | `JournalLogger` |
-| Trend | `GET /v1/observations?patient_id=...&code=...` | `Blocks` with `trend_chart` |
-| Sharing | `POST /v1/consents`, then `transition` | `ConsentGate` |
-| History | `GET /v1/journal-entries?patient_id=...` | `ActivityTrail` |
+| Sign-in | `/v1/portal` routes | See [Patient portal](portal.md) |
+| Log a reading | `POST /v1/journal-entries` | Build the form from the `journal_plugin` definition |
+| Trend | `GET /v1/observations?patient_id=...&code=...` | Plot each code with its unit |
+| Sharing | `POST /v1/consents`, then `transition` | Controls to grant and withdraw |
+| History | `GET /v1/journal-entries?patient_id=...` | Newest first |
 
 Staff at the site can read journal entries. Use `data_sharing` consent to control what leaves the site, such as a shared document.
 
@@ -63,11 +63,11 @@ Staff at the site can read journal entries. Use `data_sharing` consent to contro
 
 ```text
 Build a patient health journal in React and TypeScript on the Clinestra API.
-Read the Clinestra docs first: api_basics, clinical_consent, ui_components and example_health_journal.
+Read these Clinestra docs first: API conventions, Patient portal, Consent, Example: health journal.
 
 Screens:
 1. Sign-in by phone code through the patient portal routes.
-2. Today: a quick log of readings and medication, using JournalLogger with the published journal_plugin definitions.
+2. Today: a quick log of readings and medication, using the published journal_plugin definitions.
 3. Trends: charts of the patient's observations, with the option to choose a code and date range.
 4. Sharing: current consents, with controls to grant and withdraw them.
 
@@ -80,5 +80,5 @@ Rules:
 - Do not interpret readings as a diagnosis or show treatment advice.
 - When the API refuses a request, show its error message.
 
-Include a seed script based on the Python in example_health_journal, and a README with run steps.
+Include a seed script based on the Python in the example, and a README with run steps.
 ```

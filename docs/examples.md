@@ -17,17 +17,17 @@ Each page has:
 
 - a screenshot of the target screen
 - a Python script that creates the data the screen needs
-- the API routes and UI components to build the screen
+- the API routes behind each part of the screen
 - a prompt you can give to a coding agent
 
-The Python scripts run in Clinestra's test suite. To run one, install Clinestra and save the script to a file:
+The Python scripts run in the platform's test suite. They need only the SDK. To run one, install Clinestra and save the script to a file:
 
 ```bash
 pip install clinestra
 python example.py
 ```
 
-The screenshots are mock-ups drawn with sample data. Clinestra provides the API and the [UI components](ui_components.md). It does not include these applications. Layout, navigation and any data the resources do not hold are yours to build.
+The screenshots are mock-ups drawn with sample data. Clinestra provides the API. The applications, their layout and any data the resources don't hold are yours to build.
 
 The example definitions are for illustration only. Thresholds, schedules and clinical content must be reviewed by a clinician before use with patients.
 

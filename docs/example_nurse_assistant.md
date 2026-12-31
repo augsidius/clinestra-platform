@@ -51,12 +51,12 @@ assert h.list(nurse, "task", patient.id, status="open") == []
 
 ## Build the screen
 
-| Part | API | UI component |
+| Part | API | Notes |
 |---|---|---|
-| Next up | `GET /v1/tasks?status=open` | `TaskBoard` |
-| Create due tasks | `POST /v1/routines/run`, on a schedule | None |
-| Vitals | `POST /v1/observations` | Your own form |
-| Complete | `POST /v1/tasks/{id}/transition` | `ConceptView` |
+| Next up | `GET /v1/tasks?status=open` | Overdue first, then by priority |
+| Create due tasks | `POST /v1/routines/run`, on a schedule | Nothing to show |
+| Vitals | `POST /v1/observations` | One observation per reading |
+| Complete | `POST /v1/tasks/{id}/transition` | Offer only the moves the API allows |
 
 Call `POST /v1/routines/run` from a scheduled job on the server, not from each phone.
 
@@ -64,7 +64,7 @@ Call `POST /v1/routines/run` from a scheduled job on the server, not from each p
 
 ```text
 Build a mobile-first nurse shift application in React and TypeScript on the Clinestra API.
-Read the Clinestra docs first: api_basics, ui_components and example_nurse_assistant.
+Read these Clinestra docs first: API conventions, Care API, Example: nurse assistant.
 
 Screens:
 1. Shift: counts of due and completed tasks, then open tasks for the signed-in nurse's role, overdue first.
@@ -78,5 +78,5 @@ Rules:
 - Nurses cannot make clinical decisions. Do not show controls for them.
 - When the API refuses a request, show its error message.
 
-Include a seed script based on the Python in example_nurse_assistant, and a README with run steps.
+Include a seed script based on the Python in the example, and a README with run steps.
 ```

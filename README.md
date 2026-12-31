@@ -57,6 +57,9 @@ Six [examples](docs/examples.md) each give a screen, a Python script, the routes
 |---|---|
 | [quickstart.md](docs/quickstart.md) | Install to first API call |
 | [setup.md](docs/setup.md), [configuration.md](docs/configuration.md), [deployment.md](docs/deployment.md) | Databases, settings and production |
+| [accounts.md](docs/accounts.md), [portal.md](docs/portal.md) | Staff sign-in, and the patient portal |
+| [consent_forms.md](docs/consent_forms.md), [clinical_notes.md](docs/clinical_notes.md) | Signed forms, notes and dictation |
+| [evidence.md](docs/evidence.md) | The starter evidence packs, and adding your own |
 | [guides.md](docs/guides.md), [flows.md](docs/flows.md) | One task at a time, and complete scenarios |
 | [api_basics.md](docs/api_basics.md), [api.md](docs/api.md) | The route pattern and the full list |
 | [cli.md](docs/cli.md) | Every command |

@@ -64,13 +64,13 @@ print(status["counts"], status["next_due"])
 
 ## Build the screen
 
-| Part | API | UI component |
+| Part | API | Notes |
 |---|---|---|
-| Sign-in | `/v1/portal` routes | Your own form |
-| Today | `GET /v1/care-actions?patient_id=...` | Your own list |
-| Check-in | `POST /v1/journal-entries` | `JournalLogger` |
-| Goals | `GET /v1/outcomes?patient_id=...` | `Blocks` with `care_plan_progress` |
-| Coach | `/v1/ai` routes, `conversation` | `ConversationThread` |
+| Sign-in | `/v1/portal` routes | See [Patient portal](portal.md) |
+| Today | `GET /v1/care-actions?patient_id=...` | Show the schedule status the API returns |
+| Check-in | `POST /v1/journal-entries` | Build the form from the `journal_plugin` definition |
+| Goals | `GET /v1/outcomes?patient_id=...` | Show the latest value against the target |
+| Coach | `/v1/ai` routes, `conversation` | Show it only with `ai` consent |
 
 Programmes that follow set phases, such as an 84-day course, can add a `journey` definition with one state per phase.
 
@@ -78,14 +78,14 @@ Programmes that follow set phases, such as an 84-day course, can add a `journey`
 
 ```text
 Build a patient-facing digital therapeutics application in React and TypeScript on the Clinestra API.
-Read the Clinestra docs first: api_basics, ai_runtime, ui_components and example_digital_therapeutics.
+Read these Clinestra docs first: API conventions, Patient portal, Using the agents, Example: digital therapeutics.
 
 Screens:
 1. Sign-in by phone code through the patient portal routes.
 2. Today: active care actions with what is due, using the schedule status from the API.
-3. Check-in: the journal form for the care action, using JournalLogger.
+3. Check-in: the journal form for the care action, built from its journal_plugin definition.
 4. Goals: outcomes and progress from the patient's observations.
-5. Coach: a conversation, shown only when the patient has granted ai consent. Use ConsentGate.
+5. Coach: a conversation, shown only when the patient has granted ai consent.
 
 Write for patients: short sentences, a reading age of about 12, and no clinical abbreviations.
 
@@ -95,5 +95,5 @@ Rules:
 - Show the care team's contact details, and tell patients what to do in an emergency.
 - When the API refuses a request, show its error message.
 
-Include a seed script based on the Python in example_digital_therapeutics, and a README with run steps.
+Include a seed script based on the Python in the example, and a README with run steps.
 ```

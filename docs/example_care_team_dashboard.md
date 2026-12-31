@@ -70,26 +70,26 @@ h.create(coordinator, "task", {
 
 ## Build the screen
 
-| Part | API | UI component |
+| Part | API | Notes |
 |---|---|---|
-| Find matches | `POST /v1/patients/{id}/suggest-cohorts` for each patient | Your own job |
-| To decide | `GET /v1/proposals?status=pending` | `ProposalInbox` |
-| Approvals | `GET /v1/approvals?status=pending` | `ApprovalQueue` |
-| Members | `GET /v1/cohort-memberships?status=active` | `CohortBoard` |
-| Work | `GET /v1/tasks?status=open` | `TaskBoard` |
+| Find matches | `POST /v1/patients/{id}/suggest-cohorts` for each patient | Run it from a scheduled job |
+| To decide | `GET /v1/proposals?status=pending` | Show the rationale and origin, with accept and reject |
+| Approvals | `GET /v1/approvals?status=pending` | Nobody can decide their own request |
+| Members | `GET /v1/cohort-memberships?status=active` | Group by `cohort_key` |
+| Work | `GET /v1/tasks?status=open` | Overdue first, then by priority |
 
 ## Prompt
 
 ```text
 Build a care team dashboard in React and TypeScript on the Clinestra API.
-Read the Clinestra docs first: api_basics, longitudinal_care, ui_components and example_care_team_dashboard.
+Read these Clinestra docs first: API conventions, Longitudinal care, Safety rules, Example: care team dashboard.
 
 Screens, as a three-column board:
 1. Suggested: pending proposals whose target is cohort_membership, with their rationale.
 2. To decide: other pending proposals and approvals.
 3. In progress: active cohort members and open tasks, overdue first.
 
-Add a filter by care setting. Use ProposalInbox, ApprovalQueue, CohortBoard and TaskBoard from @clinestra/blocks.
+Add a filter by care setting.
 Add a server job that requests cohort suggestions for each patient once a day.
 
 Rules:
@@ -97,5 +97,5 @@ Rules:
 - Coordinators can see proposals but only clinicians can accept clinical ones. Show the API's refusal.
 - Clinestra has no population measures. Any count you show must come from listed records and be labelled as a simple count, not a quality measure.
 
-Include a seed script based on the Python in example_care_team_dashboard, and a README with run steps.
+Include a seed script based on the Python in the example, and a README with run steps.
 ```
