@@ -157,6 +157,10 @@ def test_document_share(api):
     assert api(DR, "POST", f"/clinical-documents/{doc['id']}/share", {})
 
 
+# Served by clinestra-agents. The run with agents installed checks these.
+AGENT_ROUTES = ("/v1/portal/interview", "/v1/portal/site/{site_key}/interview", "/v1/admin/realtime")
+
+
 def test_documented_routes_exist():
     import pathlib
     import re
@@ -167,6 +171,8 @@ def test_documented_routes_exist():
     docs = pathlib.Path(__file__).parents[1] / "docs"
     for f in docs.glob("*.md"):
         for m, p in re.findall(r"`(GET|POST|PATCH|PUT|DELETE) (/v1/[^`\s?]*)", f.read_text(encoding="utf-8")):
+            if not ai.enabled() and p.startswith(AGENT_ROUTES):
+                continue
             if "{resource}" not in p and "{path}" not in p and (m, norm(p)) not in real:
                 missing.append((f.name, m, p))
     assert not missing, missing
